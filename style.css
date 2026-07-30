@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(37, 35, 35);
+}
+
+
+
+#calcultr {
+    height: 120%;
+    width: 100%;
+    
+    
+}
+
+#btn {
+    height: 90px;
+    width: 300px;
+    background-color:rgb(58, 58, 58);
+    font-size: 24px;
+    border: 1px solid none ;
+    border-radius: 6px;
+    color: white;
+}
+
+
+#demo {
+    height: 140px;
+    width: 1200px;
+    font-size: 40px;
+    background-color: rgb(37, 35, 35);
+    border:2px solid white;
+    border-radius: 4px;
+    color: white;
+    margin-top: 80px ;
+    margin-bottom: 20px ;
+}
+
+#calcltr {
+    background-color:rgb(249, 134, 92);
+    height: 90px;
+    width: 300px;
+    font-size: 24px;
+    border: 1px solid rgb(37, 35, 35) ;
+    border-radius: 6px;
+    color: black;
+}

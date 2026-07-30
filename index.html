@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input id="demo" type="text">
+    <div id="calcultr">
+    <div>
+    <br>
+    <br>
+    <button  id="btn" onclick="press('%')">%</button>
+    <button  id="btn"onclick="cleardisplay()">AC</button>
+    <button id="btn"onclick="press('/')">/</button>
+    <button id="btn"onclick="backspace('x')">⌫</button>
+    </div>
+    <div>
+    <button id="btn"onclick="press('7')">7</button>
+    <button id="btn"onclick="press('8')">8</button>
+    <button id="btn"onclick="press('9')">9</button>
+    <button id="btn"onclick="press('*')">*</button>
+    </div>
+    <div>
+    <button id="btn"onclick="press('4')">4</button>
+    <button id="btn"onclick="press('5')">5</button>
+    <button id="btn"onclick="press('6')">6</button>
+    <button id="btn"onclick="press('-')">-</button>
+    </div>
+    <div>
+    <button id="btn"onclick="press('1')">1</button>
+    <button id="btn"onclick="press('2')">2</button>
+    <button id="btn"onclick="press('3')">3</button>
+    <button id="btn"onclick="press('+')">+</button>
+    </div>
+    <div>
+    <button id="btn"onclick="press('+/-')">+/-</button>
+    <button id="btn"onclick="press('0')">0</button>
+    <button id="btn"onclick="press('.')">.</button>
+    <button id="calcltr"onclick="calculate('=')">=</button>
+    </div>
+    </div>
+
+    <script>
+        function press(value){
+            document.getElementById("demo").value+=value;
+        }
+
+        function calculate(){
+            let exp = document.getElementById("demo").value;
+            let result = eval(exp);
+            document.getElementById("demo").value=result;
+             
+        }
+
+        function cleardisplay(){
+            document.getElementById("demo").value="";
+        }
+
+        function backspace(value){
+            let display = document.getElementById("demo");
+            display.value = display.value.slice(0, -1);
+        }
+    </script>
+    
+    
+</body>
+</html>
